@@ -16,16 +16,20 @@
 
  WaitWise is an AI-powered assistant that helps people check crowd levels and estimated waiting times before visiting a location.It collects queue information, historical patterns and service-related data to estimate future waiting times.It predicts which time slots are likely to be less crowded.It recommends a convenient time to visit and can provide alerts when conditions change.Its goal is to reduce unnecessary waiting, save time and help people plan visits smarter
 
-**# PROJECT REPORT**
+****# PROJECT REPORT****
 
 [WaitWise_Project_Report_ (1).docx](https://github.com/user-attachments/files/35584156/WaitWise_Project_Report_.1.docx)
 
 
-_# PLAGIARISM TURNITIN REPORT_****
+**# PLAGIARISM TURNITIN REPORT**
+
 
  [WaitWise_Project_Report_turnitin.pdf](https://github.com/user-attachments/files/35584026/WaitWise_Project_Report_turnitin.pdf)
+ 
 
 ** # PPT **
+
+
  [PPT DTAI WAIT WAISE.pptx](https://github.com/user-attachments/files/35584410/PPT.DTAI.WAIT.WAISE.pptx)
 
 
