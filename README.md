@@ -21,7 +21,7 @@
 [WaitWise_Project_Report_ (1).docx](https://github.com/user-attachments/files/35584156/WaitWise_Project_Report_.1.docx)
 
 
-**# PLAGIARISM TURNITIN REPORT**
+**# PLAGIARISM TURNITIN REPORT FOR PROJECT REPORT**
 
 
  [WaitWise_Project_Report_turnitin.pdf](https://github.com/user-attachments/files/35584026/WaitWise_Project_Report_turnitin.pdf)
@@ -31,6 +31,21 @@
 
 
  [PPT DTAI WAIT WAISE.pptx](https://github.com/user-attachments/files/35584410/PPT.DTAI.WAIT.WAISE.pptx)
+
+** #SYNOPSIS**
+
+[Project_Synopsis_.pdf](https://github.com/user-attachments/files/35631792/Project_Synopsis_.pdf)
+
+**# PLAGIARISM TURNITIN REPORT FOR SYNOPSIS**
+
+[synopsis (5).pdf](https://github.com/user-attachments/files/35632066/synopsis.5.pdf)
+
+
+
+
+
+
+ 
 
 
 
